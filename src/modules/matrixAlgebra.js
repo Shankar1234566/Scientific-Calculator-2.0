@@ -586,4 +586,3 @@ export class MatrixAlgebraEngine {
     this.history.length = 0;
   }
 }
-

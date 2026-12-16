@@ -101,4 +101,3 @@ export function runMatrixAlgebraVerification() {
   engine.clearAuditState();
   return results.length;
 }
-

@@ -101,4 +101,3 @@ export function runComplexArithmeticVerification() {
   engine.clearAuditState();
   return results.length;
 }
-

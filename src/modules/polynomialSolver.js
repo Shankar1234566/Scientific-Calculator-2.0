@@ -586,4 +586,3 @@ export class PolynomialSolverEngine {
     this.history.length = 0;
   }
 }
-

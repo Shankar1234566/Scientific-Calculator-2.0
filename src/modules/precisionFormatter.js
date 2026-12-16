@@ -586,4 +586,3 @@ export class PrecisionFormatterEngine {
     this.history.length = 0;
   }
 }
-

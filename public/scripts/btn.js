@@ -1,4 +1,4 @@
-// DISPLAY
+﻿// DISPLAY
 export const display = document.querySelector('.display__input');
 
 // CONTROLS

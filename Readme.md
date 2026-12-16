@@ -1,6 +1,6 @@
-![Scientific Calculator 2.0 cover](screenshots/cover.avif)
+﻿![Scientific Calculator 2.0 cover](screenshots/cover.avif)
 
-# Scientific Calculator 2.0 🧮
+# Scientific Calculator 2.0 ðŸ§®
 
 ## Introduction
 
@@ -10,38 +10,38 @@ Welcome to Scientific Calculator 2.0! This project is a sophisticated tool desig
 
 ## Features
 
-### Modern Interface 🎨
+### Modern Interface ðŸŽ¨
 - **Sleek Design**: The calculator boasts a clean and modern interface with vibrant, saturated colors to enhance usability and aesthetics.
 
-### Comprehensive Scientific Operations 📐
+### Comprehensive Scientific Operations ðŸ“
 - **Wide Range of Functions**: Covers most scientific operations, including trigonometric, logarithmic, and exponential functions, among others.
 
-### Secure and Efficient 🚫
+### Secure and Efficient ðŸš«
 - **No `eval` Used**: For better security, the calculator does not utilize the `eval` function. All operations are manually implemented from the ground up, ensuring a safer and more controlled environment.
 
-### Post-Fix Notation 📊
+### Post-Fix Notation ðŸ“Š
 - **Advanced Calculation Method**: Implements the PostFix notation (Reverse Polish Notation) as discussed in "Data Structures & Algorithm Analysis in C++" by Mark Weiss, ensuring accurate handling of operator precedence.
 
-### Responsive Design 📱
+### Responsive Design ðŸ“±
 - **Adaptability**: The design is fully responsive, providing an optimal experience across various devices, including desktops, tablets, and smartphones.
 
-### Input Flexibility 🖱️⌨️
+### Input Flexibility ðŸ–±ï¸âŒ¨ï¸
 - **Mouse and Keyboard Support**: Fully supports both mouse and keyboard inputs, making it easy to use in different scenarios.
 
-### Interactive Behaviors and Sound Effects 🔊
+### Interactive Behaviors and Sound Effects ðŸ”Š
 - **Enhanced User Experience**: Includes interactive behaviors and sound effects to make the calculation process more engaging and intuitive.
 
-## Technologies Used 👨‍💻
+## Technologies Used ðŸ‘¨â€ðŸ’»
 
 - **HTML**: Forms the structure of the calculator's interface.
 - **CSS**: Used to style the interface with modern and vibrant aesthetics.
 - **JavaScript**: Powers the calculator's functionality, implementing custom algorithms and handling user interactions.
 
-## Project Structure ⚙️
+## Project Structure âš™ï¸
 
 The project is organized to separate concerns clearly, with distinct directories for HTML, CSS, and JavaScript files. This structure facilitates easy maintenance and expansion.
 
-## Screenshots & Descriptions 🖼️
+## Screenshots & Descriptions ðŸ–¼ï¸
 
 ### Screenshot 1: Modern Interface
 ![Modern Interface](/screenshots/1.png)
@@ -68,17 +68,17 @@ The project is organized to separate concerns clearly, with distinct directories
 
 ***Description**: Interactive behaviors and sound effects for better user experience.*
 
-## How to Use 📃
+## How to Use ðŸ“ƒ
 
 1. **Download or Clone the Repository**: Start by downloading or cloning this repository to your local machine.
 2. **Open in Browser**: Simply run ```npm start``` on your devlopement setup, or build the application to suit your needs, as ***scss needs to compile for the css to show up as intended***.
 3. **Perform Calculations**: Use the interface to enter calculations and explore various scientific functions.
 4. **Enjoy the Features**: Take advantage of the responsive design, interactive elements, and comprehensive operations.
 
-## Contributing 💌
+## Contributing ðŸ’Œ
 
 Feel free to fork the repository and submit pull requests. Suggestions for improvements or additional features are welcome!
 
-## License ⚖️
+## License âš–ï¸
 
 This project is open-source and available under the [MIT License](LICENSE).

@@ -101,4 +101,3 @@ export function runPolynomialSolverVerification() {
   engine.clearAuditState();
   return results.length;
 }
-

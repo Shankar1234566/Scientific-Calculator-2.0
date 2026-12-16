@@ -101,4 +101,3 @@ export function runStatisticalEngineVerification() {
   engine.clearAuditState();
   return results.length;
 }
-

@@ -1,4 +1,4 @@
-import * as btn from './btn.js';
+﻿import * as btn from './btn.js';
 import calc from './calculator.js';
 
 const calculator = new calc();
@@ -27,7 +27,7 @@ document.querySelector('.calc').addEventListener('click', (event) => {
 			calculator.calculate();
 			break;
 		case btn.sroot:
-			calculator.append('√');
+			calculator.append('âˆš');
 			break;
 		case btn.ab:
 			calculator.append('/');
@@ -66,7 +66,7 @@ document.querySelector('.calc').addEventListener('click', (event) => {
 			calculator.append('log');
 			break;
 		case btn.root3:
-			calculator.append('3_√');
+			calculator.append('3_âˆš');
 			break;
 		case btn.factorial:
 			calculator.append('!');
@@ -135,10 +135,10 @@ document.querySelector('.calc').addEventListener('click', (event) => {
 			calculator.append('x10^');
 			break;
 		case btn.pie:
-			calculator.append('π');
+			calculator.append('Ï€');
 			break;
 		case btn.sq2:
-			calculator.append(`√2`);
+			calculator.append(`âˆš2`);
 			break;
 		case btn.del:
 			calculator.delete();
@@ -191,7 +191,7 @@ document.addEventListener('keydown', (event) => {
 		case '^':
 			calculator.append('^');
 			break;
-		case '²': // Superscript 2, typically Shift + 2
+		case 'Â²': // Superscript 2, typically Shift + 2
 			calculator.append('^2');
 			break;
 		case 'l': // 'l' could be used for logarithms ( any base )
@@ -237,7 +237,7 @@ document.addEventListener('keydown', (event) => {
 
 		// Roots and Factorials
 		case 'r': // Square root
-			calculator.append('√');
+			calculator.append('âˆš');
 			break;
 		case '!':
 			calculator.append('!');
@@ -253,7 +253,7 @@ document.addEventListener('keydown', (event) => {
 
 		// Constants
 		case 'p': // PI
-			calculator.append('π');
+			calculator.append('Ï€');
 			break;
 
 		// Parentheses

@@ -586,4 +586,3 @@ export class NumericalCalculusEngine {
     this.history.length = 0;
   }
 }
-

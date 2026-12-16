@@ -101,4 +101,3 @@ export function runNumericalCalculusVerification() {
   engine.clearAuditState();
   return results.length;
 }
-

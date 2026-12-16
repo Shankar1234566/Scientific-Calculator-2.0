@@ -586,4 +586,3 @@ export class UnitConversionsEngine {
     this.history.length = 0;
   }
 }
-

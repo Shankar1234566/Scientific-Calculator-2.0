@@ -586,4 +586,3 @@ export class LinearSystemsEngine {
     this.history.length = 0;
   }
 }
-

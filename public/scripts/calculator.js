@@ -1,4 +1,4 @@
-import * as btn from './btn.js';
+﻿import * as btn from './btn.js';
 
 const btnsound = new Audio('../sounds/button.wav');
 const clcsound = new Audio('../sounds/calculate.wav');
@@ -15,7 +15,7 @@ export const operations = [
 	'x10^',
 	'P',
 	'C',
-	'√',
+	'âˆš',
 	'^2',
 	'^',
 	'^-',
@@ -26,7 +26,7 @@ export const operations = [
 	'sin',
 	'tan',
 	'log',
-	'3_√',
+	'3_âˆš',
 	'!',
 	'%',
 	'acos',
@@ -41,8 +41,8 @@ export const precedenceMap = {
 	'/': 2,
 	'%': 2,
 	'^': 3,
-	'√': 4,
-	'3_√': 4,
+	'âˆš': 4,
+	'3_âˆš': 4,
 	'^2': 4,
 	'^-': 4,
 	log: 4,
@@ -62,7 +62,7 @@ export const precedenceMap = {
  * Calculator class
  * @class
  * @classdesc A class representing a calculator
- * @property {Object} constants - An object containing the constants π and e
+ * @property {Object} constants - An object containing the constants Ï€ and e
  * @property {HTMLInputElement} display - The display element
  * @property {string} currentExpression - The current expression being evaluated
  * @property {boolean} isPoweredOn - A boolean indicating if the calculator is powered on
@@ -73,7 +73,7 @@ export const precedenceMap = {
 class Calculator {
 	constructor() {
 		this.constants = {
-			π: Math.PI,
+			Ï€: Math.PI,
 			e: Math.E,
 		};
 		this.display = btn.display;
@@ -111,9 +111,9 @@ class Calculator {
 	infixToPostfix(expression) {
 		const output = [];
 		const stack = [];
-		expression = expression.replace(/π/g, this.constants['π']).replace(/e(?!xp)/g, this.constants['e']);
+		expression = expression.replace(/Ï€/g, this.constants['Ï€']).replace(/e(?!xp)/g, this.constants['e']);
 		const tokens = expression.match(
-			/(\d+\.?\d*|exp|\^-|\.\d+|[+\-x/^√!%()]|x10\^|\^2|log_2|ln|cos|sin|tan|log|3_√|[PC]|acos|asin|atan)/g
+			/(\d+\.?\d*|exp|\^-|\.\d+|[+\-x/^âˆš!%()]|x10\^|\^2|log_2|ln|cos|sin|tan|log|3_âˆš|[PC]|acos|asin|atan)/g
 		);
 
 		for (let token of tokens) {
@@ -189,7 +189,7 @@ class Calculator {
 	 */
 	isUnaryOperator(operator) {
 		return [
-			'√',
+			'âˆš',
 			'^2',
 			'log_2',
 			'ln',
@@ -201,7 +201,7 @@ class Calculator {
 			'asin',
 			'atan',
 			'log',
-			'3_√',
+			'3_âˆš',
 			'!',
 		].includes(operator);
 	}
@@ -215,7 +215,7 @@ class Calculator {
 	 */
 	applyUnaryOperation(operator, value) {
 		switch (operator) {
-			case '√':
+			case 'âˆš':
 				return Math.sqrt(value);
 			case '^2':
 				return Math.pow(value, 2);
@@ -239,7 +239,7 @@ class Calculator {
 				return Math.round(Math.atan(value), 3);
 			case 'log':
 				return Math.log10(value);
-			case '3_√':
+			case '3_âˆš':
 				return Math.cbrt(value);
 			case '!':
 				return this.factorial(value);

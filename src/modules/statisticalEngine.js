@@ -586,4 +586,3 @@ export class StatisticalEngineEngine {
     this.history.length = 0;
   }
 }
-

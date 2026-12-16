@@ -586,4 +586,3 @@ export class ComplexArithmeticEngine {
     this.history.length = 0;
   }
 }
-

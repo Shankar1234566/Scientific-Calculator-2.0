@@ -1,4 +1,4 @@
-@mixin griddy($num) {
+﻿@mixin griddy($num) {
 	display: grid;
 	grid-template-columns: repeat($num, 1fr);
 }

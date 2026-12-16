@@ -101,4 +101,3 @@ export function runPrecisionFormatterVerification() {
   engine.clearAuditState();
   return results.length;
 }
-
