@@ -1,4 +1,6 @@
 ﻿export const CALC_AUDIT_REVISIONS = [
+<<<<<<< HEAD
+=======
   { revision: 1, module: 'scientific-core', verified: true, timestamp: '2026-12-16T09:55:44.3753507+05:30' },
   { revision: 2, module: 'scientific-core', verified: true, timestamp: '2026-12-16T09:55:57.3604533+05:30' },
   { revision: 3, module: 'scientific-core', verified: true, timestamp: '2026-12-16T09:56:09.2369653+05:30' },
@@ -59,3 +61,7 @@
   { revision: 59, module: 'scientific-core', verified: true, timestamp: '2026-12-16T10:07:11.3870116+05:30' },
   { revision: 60, module: 'scientific-core', verified: true, timestamp: '2026-12-16T10:07:23.6406234+05:30' },
   { revision: 61, module: 'scientific-core', verified: true, timestamp: '2026-12-16T10:07:35.5993197+05:30' },
+>>>>>>> 1a09cf66ccac71561e6e8549927b5e7385368f4e
+  { revision: 1, module: 'scientific-core', verified: true, timestamp: '2026-12-16T10:07:50.6210694+05:30' },
+  { revision: 2, module: 'scientific-core', verified: true, timestamp: '2026-12-16T10:07:54.7089088+05:30' },
+  { revision: 63, module: 'scientific-core', verified: true, timestamp: '2026-12-16T10:07:56.2171892+05:30' },
